@@ -4,15 +4,9 @@ Knockback: 1
 
 Crafting Recipe:
 
-|--X|
+![recipe](https://github.com/Command17/Bats/assets/84639718/a9cf98b0-5ea6-432a-bca9-47f7451802c6)
 
-|-X-|
-
-|S--|
-
-X: Planks
-
-S: Sticks
+(Works with every kind of planks)
 
 # Stone Bat
 
@@ -20,15 +14,9 @@ Knockback: 1.5
 
 Crafting Recipe:
 
-|--X|
+![recipe](https://github.com/Command17/Bats/assets/84639718/3043e22f-f6ab-480f-af91-bc087e45ad06)
 
-|-X-|
-
-|S--|
-
-X: Cobblestone
-
-S: Sticks
+(Works with every kind of cobblestone)
 
 # Iron Bat
 
@@ -36,15 +24,7 @@ Knockback: 2
 
 Crafting Recipe:
 
-|--X|
-
-|-X-|
-
-|S--|
-
-X: Iron Ingot
-
-S: Sticks
+![recipe](https://github.com/Command17/Bats/assets/84639718/f046a79a-3fc0-4c25-af6d-d72709918389)
 
 # Gold Bat
 
@@ -52,15 +32,7 @@ Knockback: 2.5
 
 Crafting Recipe:
 
-|--X|
-
-|-X-|
-
-|S--|
-
-X: Gold Ingot
-
-S: Sticks
+![recipe](https://github.com/Command17/Bats/assets/84639718/c195f6c3-a18f-4db2-91c9-4676e239724c)
 
 # Diamond Bat
 
@@ -68,15 +40,7 @@ Knockback: 3
 
 Crafting Recipe:
 
-|--X|
-
-|-X-|
-
-|S--|
-
-X: Diamond
-
-S: Sticks
+![recipe](https://github.com/Command17/Bats/assets/84639718/a3a4e38f-329c-49d0-b232-bd77ce7a7a36)
 
 # Netherite Bat
 
@@ -84,7 +48,7 @@ Knockback: 3.5
 
 Crafting Recipe:
 
-In a smithing table with an upgrade smithing template, netherite ingot and a diamond bat
+![smithing-recipe](https://github.com/Command17/Bats/assets/84639718/b8a11bd9-3f67-40ff-a3bf-8b99368aefdd)
 
 # Obsidian Bat
 
@@ -92,15 +56,7 @@ Knockback: 3.25
 
 Crafting Recipe:
 
-|--X|
-
-|-X-|
-
-|S--|
-
-X: Obsidian
-
-S: Sticks
+![recipe](https://github.com/Command17/Bats/assets/84639718/e65da761-abf8-4325-bb42-b57094b9dcd1)
 
 # TNT Bat
 
@@ -110,15 +66,7 @@ Ability: Creates an explosion at the enemy with power 1
 
 Crafting Recipe:
 
-|--X|
-
-|-X-|
-
-|S--|
-
-X: TNT
-
-S: Sticks
+![crafting-grid(7)](https://github.com/Command17/Bats/assets/84639718/a805d130-f94a-4727-ab63-2d6a4261677a)
 
 # Snow Bat
 
@@ -128,15 +76,7 @@ Ability: Freezes the enemy like if it was in powdered snow
 
 Crafting Recipe:
 
-|--X|
-
-|-X-|
-
-|S--|
-
-X: Snow Block
-
-S: Sticks
+![recipe](https://github.com/Command17/Bats/assets/84639718/ec77ab71-3d56-4f3d-adfa-f7680de3b519)
 
 # Soft Bat
 
@@ -144,11 +84,7 @@ Knockback: 2
 
 Crafting Recipe:
 
-|XS-|
-
-X: Wooden Bat
-
-S: White Wool
+![recipe](https://github.com/Command17/Bats/assets/84639718/bd8356e5-bf62-46c5-b1a5-235683763dca)
 
 # Glowstone Bat
 
@@ -158,12 +94,4 @@ Ability: Makes the enemy glow
 
 Crafting Recipe:
 
-|--X|
-
-|-X-|
-
-|S--|
-
-X: Glowstone
-
-S: Sticks
+![recipe](https://github.com/Command17/Bats/assets/84639718/69cb5907-1c7b-4d07-98c8-74c26e9cdb4a)
