@@ -95,3 +95,23 @@ Ability: Makes the enemy glow
 Crafting Recipe:
 
 ![recipe](https://github.com/Command17/Bats/assets/84639718/69cb5907-1c7b-4d07-98c8-74c26e9cdb4a)
+
+# Magma Bat
+
+Knockback: 1.5
+
+Ability: Sets the enemy on fire
+
+Crafting Recipe:
+
+![recipe](https://github.com/Command17/Bats/assets/84639718/a9e5be62-39fc-49b8-9dbf-483be6de8d73)
+
+# Launching Bat
+
+Knockback: 2.75
+
+Crafting Recipe:
+
+![recipe](https://github.com/Command17/Bats/assets/84639718/fe39e424-e5a5-4aad-9ff4-4dc739945c14)
+
+
