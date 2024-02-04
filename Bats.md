@@ -114,4 +114,22 @@ Crafting Recipe:
 
 ![recipe](https://github.com/Command17/Bats/assets/84639718/fe39e424-e5a5-4aad-9ff4-4dc739945c14)
 
+# Copper Bat
+
+Charges up when hitting mobs in a thunder storm.
+It can produce lightning.
+
+Knockback: 1.75
+
+Crafting Recipe:
+
+![recipe](https://github.com/Command17/Bats/assets/84639718/61272e40-0c9c-4ab9-a7d7-31b1204bfac7)
+
+# Cloud Bat
+
+Gives the enemy levitation.
+
+Can only be found in end cities with a chance from 10% and can't be crafted.
+
+Knockback: 6
 
